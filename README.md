@@ -7,3 +7,4 @@ Gives gift ideas from who the person is, the occasion and the budget the user st
 Use the `/gift-finder` command followed by the details the skill needs, or say "Gift ideas for my dad" or "What should I buy for her birthday".
 
 Created by Aryanmouli Cherupalli.
+A Claude skill by Aryanmouli Cherupalli.
